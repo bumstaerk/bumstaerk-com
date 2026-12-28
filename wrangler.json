@@ -8,6 +8,10 @@
 		"enabled": true
 	},
 	"upload_source_maps": true,
+	"routes": [
+		{ "pattern": "bumstaerk.com", "custom_domain": true },
+		{ "pattern": "www.bumstaerk.com", "custom_domain": true }
+	],
 	"vars": {
 		"VALUE_FROM_CLOUDFLARE": "Hello from Cloudflare"
 	}
